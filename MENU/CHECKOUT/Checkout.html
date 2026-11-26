@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHECKOUT - The Daily Wings</title>
+  <link rel="stylesheet" href="Checkout.css">
+</head>
+
+<body>
+  <script src="Checkout.js" defer></script>
+  <section class="header">
+    <div class="YungBanner">
+      <div class="lalagyanNgLogo">
+        <img src="checkout-images/logo-icon.png" class="logoNaPic" alt="Logo">
+        <img src="checkout-images/logo-text.png" class="logoNaSulat" alt="The Daily Wings">
+      </div>
+      eto copy mo gie
+      <div class="nav">
+        <a href="../../HOMEPAGE/HOME.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" />
+          </svg>
+          <span>Home</span>
+        </a>
+        <a href="../../MENU/INDEX.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none" />
+          </svg>
+          <span>Menu</span>
+        </a>
+        <a href="../../FAQS/FAQS.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" fill="none" />
+            <path d="M9.5 9.5a2.5 2.5 0 0 1 4.9.8c0 1.7-2.4 2.2-2.4 3.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" />
+            <circle cx="12" cy="17.2" r="1.2" fill="currentColor" />
+          </svg>
+          <span>FAQS</span>
+        </a>
+        <a href="../../CONTACT US/CONTACT.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span>Contact Us</span>
+        </a>
+      </div>
+      from here
+    </div>
+  </section>
+
+  <section class="bg-design">
+    <section class="checkoutLaman">
+      <aside class="stripe-rail stripe-left" aria-hidden="true">
+        <span class="bar-thick"></span>
+        <span class="bar-narrow"></span>
+        <span class="bar-narrow"></span>
+      </aside>
+
+      <div class="Checkout-container">
+        <h1 class="page-title">CHECKOUT</h1>
+        <hr class="title-divider" />
+
+        <form class="checkout-grid" id="checkoutForm" action="#" method="post" novalidate>
+          <section class="panel contact-panel">
+            <h2 class="panel-heading">Contact Details</h2>
+
+            <div class="name-row">
+              <input type="text" name="first_name" placeholder="First Name" required />
+              <input type="text" name="last_name" placeholder="Last Name" required />
+            </div>
+
+            <input type="tel" name="mobile_number" class="half-input" placeholder="Mobile Number (e.g. 09171234567)" maxlength="11" required />
+
+            <p class="pickup-note">Kindly disregard this part if you chose to 'Pick Up'.</p>
+
+            <div class="address-stack" id="addressStack">
+              <input type="text" name="province" placeholder="Province/Region" />
+              <input type="text" name="city" placeholder="City/Municipality" />
+              <input type="text" name="barangay" placeholder="Barangay" />
+              <input type="text" name="street" placeholder="Number/Street Name" />
+              <input type="text" name="postal" class="half-input" placeholder="Postal Number (4 digits)" maxlength="4" />
+            </div>
+          </section>
+
+          <div class="right-column">
+            <section class="panel options-panel">
+              <h2 class="panel-heading">Delivery Mode</h2>
+              <div class="pill-group">
+                <label class="pill-option">
+                  <input type="radio" name="delivery_mode" value="pick-up" checked />
+                  <span>Pick up</span>
+                </label>
+                <label class="pill-option">
+                  <input type="radio" name="delivery_mode" value="delivery" />
+                  <span>Delivery</span>
+                </label>
+              </div>
+
+              <h2 class="panel-heading payment-heading">Payment Method</h2>
+              <div class="pill-group">
+                <label class="pill-option">
+                  <input type="radio" name="payment_mode" value="cash" checked />
+                  <span>Cash</span>
+                </label>
+                <label class="pill-option">
+                  <input type="radio" name="payment_mode" value="e-cash" />
+                  <span>E-cash</span>
+                </label>
+              </div>
+            </section>
+
+            <div class="panel total-panel" id="checkoutTotalPanel">
+              <span class="total-label">TOTAL</span>
+              <span class="total-amount" id="checkoutTotal">&#8369;0</span>
+            </div>
+
+            <div class="panel order-message-panel" id="orderMessagePanel">
+              <div class="order-message-header">
+                <h2 class="panel-heading order-message-title">Order Summary</h2>
+                <span class="order-status-badge" id="orderStatusBadge">Incomplete</span>
+              </div>
+
+              <textarea
+                id="orderMessageText"
+                class="order-message-textarea"
+                rows="10"
+                readonly
+                aria-label="Generated order message"
+              ></textarea>
+
+              <p class="order-helper-text" id="orderHelperText">
+                Fill out all required fields properly to complete your order message.
+              </p>
+
+              <div class="order-action-buttons" id="orderActionButtons" hidden>
+                <button type="button" id="copyOrderBtn" class="order-action-btn copy-btn">
+                  Copy Message
+                </button>
+                <a
+                  id="sendOrderBtn"
+                  class="order-action-btn send-btn"
+                  href="https://www.facebook.com/profile.php?id=61583331066350"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Redirect to Messenger
+                </a>
+              </div>
+            </div>
+
+            <p class="disclaimer-note">
+              Note: Once the order has been handed over to the rider, we will no longer be responsible for any issues may occur during delivery. Thank you for understanding!
+            </p>
+          </div>
+        </form>
+      </div>
+
+      <aside class="stripe-rail stripe-right" aria-hidden="true">
+        <span class="bar-narrow"></span>
+        <span class="bar-narrow"></span>
+        <span class="bar-thick"></span>
+      </aside>
+    </section>
+  </section>
+
+  <footer class="YungFooter">
+    <div class="footer-left">
+      <span>copyright &copy; 2026 All rights reserved |</span>
+      <a
+        href="https://www.facebook.com/profile.php?id=61583331066350"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="fb-link"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z" />
+        </svg>
+        <span>FB: The Daily Wings Gyud food</span>
+      </a>
+    </div>
+
+    <div class="nav footer-nav">
+      <a href="../../HOMEPAGE/HOME.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" />
+        </svg>
+        <span>Home</span>
+      </a>
+      <a href="../../MENU/INDEX.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none" />
+        </svg>
+        <span>Menu</span>
+      </a>
+      <a href="../../FAQS/FAQS.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" fill="none" />
+          <path d="M9.5 9.5a2.5 2.5 0 0 1 4.9.8c0 1.7-2.4 2.2-2.4 3.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" />
+          <circle cx="12" cy="17.2" r="1.2" fill="currentColor" />
+        </svg>
+        <span>FAQS</span>
+      </a>
+      <a href="../../CONTACT US/CONTACT.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+        <span>Contact Us</span>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>

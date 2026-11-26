@@ -1,0 +1,371 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #0b2a3f;
+  background-color: white;
+  background-image: url("home-images/background\ image.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.YungBanner {
+  background-color: #0b2a3f;
+  height: 105px;
+  padding: 0 5% 0 2%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logoNaPic {
+  width: 64px;
+  vertical-align: middle;
+}
+
+.logoNaSulat {
+  width: 240px;
+  vertical-align: middle;
+}
+
+.nav a {
+  color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap;
+    margin-left: 21px;
+}
+
+.nav a:hover {
+  color: #f08a24;
+}
+
+.bg-design {
+    flex: 1;
+    display: flex;
+}
+
+
+.homeLaman {
+  position: relative;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 0px 40px 130px;
+    gap: 20px;
+    min-height: 550px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.stripes {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  gap: 10px;
+}
+
+.left {
+  left: 10px;
+}
+
+
+.stripe {
+  width: 14px;
+  background-color: #d32f2f;
+}
+
+.bigstripes {
+  width: 28px;
+  background-color: #d32f2f;
+}
+
+.quote {
+  position: relative;
+  z-index: 2;
+  padding-left: 0px;
+  width: 48%;
+  text-align: left;
+}
+
+.quote h1{
+  font-size: clamp(2.4rem, 3.8vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.32;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+  margin-bottom: 24px;
+  margin-top: 0;
+  margin-left: 38px;
+  object-fit: contain;
+}
+
+.highlight-sauce {
+  color: #d62828;
+  font-style: italic;
+}
+
+.homeButton {
+  display: inline-block;
+  background-color: #f28522;
+  color: #ffffff;
+  font-size: 1.5rem;
+  margin-left: 38px;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2.5px;
+  object-fit: contain;
+  padding: 15px 38px;
+  border-radius: 50px;
+  border: 3px solid #ffffff;
+  box-shadow: 0 0 0 2px #f28522, 
+              0 6px 14px rgba (0, 0, 0, 0.15);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.homeButton:hover {
+  background-color: #df7414;
+  transform: translateY(-2px);
+}
+
+.malakingPicture {
+  position: absolute;
+    right: -5%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 65%;
+    max-width: 850px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.Bilao-chicken {
+    width: 130%;
+    height: auto;
+    object-fit: contain;
+    margin-right: -20px;
+}
+
+.YungFooter {
+  background-color: #0b2a3f;
+  padding: 25px;
+}
+
+.YungFooter p {
+font-family: Arial, sans-serif;
+color: #f7efed;
+text-align: center;
+}
+
+@media screen and (max-width: 900px) {
+    .homeLaman {
+        min-height: 500px;
+        padding: 40px 40px 40px 80px;
+    }
+
+    .malakingPicture {
+        right: -10%;
+        width: 65%;
+    }
+
+    .quote {
+        width: 55%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .homeLaman {
+        min-height: 650px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 35px 30px 35px 70px;
+    }
+
+    .quote {
+        width: 100%;
+    }
+
+    .quote h1 {
+        font-size: clamp(28px, 7vw, 38px);
+        margin-left: 0;
+    }
+
+    .homeButton {
+        margin-left: 0;
+        font-size: 18px;
+        padding: 12px 25px;
+    }
+
+    .malakingPicture {
+        position: relative;
+        top: auto;
+        right: auto;
+        transform: none;
+        width: 110%;
+        max-width: 450px;
+        margin: 20px 0 0 auto;
+    }
+}
+
+@media screen and (max-width: 900px) {
+  .YungBanner {
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    gap: 18px;
+  }
+
+  .logoNaPic {
+    width: 55px;
+  }
+
+  .logoNaSulat {
+    width: 210px;
+  }
+
+  .nav {
+    gap: 25px;
+  }
+
+  .nav a {
+    font-size: 16px;
+  }
+
+  .homeLaman {
+    padding: 25px 60px 50px;
+  }
+
+  div.boxes {
+    max-width: 750px;
+    padding: 20px;
+    gap: 30px;
+  }
+
+  div.textbox,
+  div.addressbox {
+    padding: 25px;
+    min-height: 180px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .YungBanner {
+    padding: 18px 12px;
+    gap: 15px;
+  }
+
+  .logoNaPic {
+    width: 45px;
+  }
+
+  .logoNaSulat {
+    width: 180px;
+  }
+
+  .nav {
+    gap: 12px 20px;
+    justify-content: center;
+  }
+
+  .nav a {
+    font-size: 14px;
+  }
+
+  .yungLaman {
+    padding: 25px 35px 40px;
+  }
+
+  .stripes {
+    gap: 5px;
+  }
+
+  .left {
+    left: 5px;
+  }
+
+  .right {
+    right: 5px;
+  }
+
+  .stripe {
+    width: 4px;
+  }
+
+  .bigstripes {
+    width: 8px;
+  }
+
+  .YungFooter {
+    padding: 18px;
+  }
+  .quote h1 {
+    margin-left: -60px;
+  }
+
+  .homeButton {
+    margin-left: -60px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .YungBanner {
+    padding: 15px 8px;
+  }
+
+  .logoNaPic {
+    width: 38px;
+  }
+
+  .logoNaSulat {
+    width: 150px;
+  }
+
+  .nav {
+    gap: 10px 14px;
+  }
+
+  .nav a {
+    font-size: 12px;
+  }
+
+  .yungLaman {
+    padding: 20px 25px 35px;
+  }
+
+  .quote h1{
+    justify-content: center;
+  }
+}
+
+.header {
+ position: sticky;
+  top: 0;
+  z-index: 100; 
+}

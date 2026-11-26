@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rice Meal - MENU - The Daily Wings</title>
+  <link rel="stylesheet" href="RICE.css">
+</head>
+<body>
+
+<section class="header">
+    <div class="YungBanner">
+        <div class="lalagyanNgLogo">
+            <img src="menu-images/logo-icon.png" class="logoNaPic" alt="Logo">
+            <img src="menu-images/logo-text.png" class="logoNaSulat" alt="The Daily Wings">
+        </div>
+      <div class="nav">
+            <a href="../HOMEPAGE/HOME.html">Home</a>
+            <a href="../MENU/INDEX.html">Menu</a>
+            <a href="../FAQS/FAQS.html">FAQS</a>
+            <a href="../CONTACT US/CONTACT.html">Contact Us</a>
+        </div>
+    </div>
+</section>
+
+<section class=bg-design>
+  <div class="yungLaman">
+
+    <div class="stripes left">
+      <div class="stripe malaki"></div>
+      <div class="stripe"></div>
+      <div class="stripe"></div>
+    </div>
+    <div class="stripes right">
+      <div class="stripe"></div>
+      <div class="stripe"></div>
+      <div class="stripe malaki"></div>
+    </div>
+
+    <h1>RICE MEAL</h1>
+
+    <div class="pilianNgMenu">
+      <a href="RICE.html" class="youAreHereCurrently">RICE MEAL</a>
+      <a href="ALACARTE.html">ALA CARTE</a>
+      <a href="BILAO.html">BILAO WINGS</a>
+    </div>
+
+    <form id="orderForm">
+      <div class="yungMenu">
+        <div class="items">
+
+          <label class="card">
+            <img src="menu-images/2pc-wing-meal.png" alt="2PC Wing Meal">
+            <input type="radio" name="item" value="2PC WING MEAL" data-price="149.00" data-flavors="1">
+            <b>2PC WING MEAL</b> <span>₱149.00</span><br>
+            <small>1 flavor with 1 java rice</small>
+          </label>
+
+          <label class="card">
+            <img src="menu-images/4pc-wing-meal.png" alt="4PC Wing Meal">
+            <input type="radio" name="item" value="4PC WING MEAL" data-price="219.00" data-flavors="1">
+            <b>4PC WING MEAL</b> <span>₱219.00</span><br>
+            <small>1 flavor with 1 java rice</small>
+          </label>
+
+          <label class="card">
+            <img src="menu-images/2pc-shawarma-meal.png" alt="2PC Shawarma Meal">
+            <input type="radio" name="item" value="2PC SHAWARMA MEAL" data-price="249.00" data-flavors="1">
+            <b>2PC SHAWARMA MEAL</b> <span>₱249.00</span><br>
+            <small>1 flavor with 1 shawarma rice</small>
+          </label>
+
+          <label class="card">
+            <img src="menu-images/4pc-shawarma-meal.png" alt="4PC Shawarma Meal">
+            <input type="radio" name="item" value="4PC SHAWARMA MEAL" data-price="309.00" data-flavors="1">
+            <b>4PC SHAWARMA MEAL</b> <span>₱309.00</span><br>
+            <small>1 flavor with 1 shawarma rice</small>
+          </label>
+
+          <label class="card">
+            <img src="menu-images/shawarma-rice.png" alt="Shawarma Rice">
+            <input type="radio" name="item" value="SHAWARMA RICE" data-price="149.00" data-flavors="0">
+            <b>SHAWARMA RICE</b> <span>₱149.00</span><br>
+            <small>no flavor needed</small>
+          </label>
+        </div>
+
+        <div class="boxNgOrder">
+    
+          <h3>YOUR ORDER</h3>
+
+          <div id="flavorOption">
+            <p><b>FLAVORS:</b></p>
+
+            <p id="flavorInstruction">Select a product first.</p>
+
+            <label class="flavor">
+              <input type="checkbox" name="flavor" value="Garlic Parmesan">Garlic Parmesan<br>
+            </label>
+            
+            <label>
+              <input type="checkbox" name="flavor" value="Smokey BBQ">Smokey BBQ<br>
+            </label>
+
+            <label>
+              <input type="checkbox" name="flavor" value="Hot Buffalo">Hot Buffalo<br>
+            </label>
+
+            <label>
+              <input type="checkbox" name="flavor" value="Cream of Tartar">Cream of Tartar<br>
+            </label>
+            
+            <label>
+              <input type="checkbox" name="flavor" value="Honey Mustard">Honey Mustard<br>
+            </label>
+
+            <label>
+              <input type="checkbox" name="flavor" value="Garlic Mayo">Garlic Mayo<br>
+            </label>
+
+            <p>Subtotal: &#8369 <span id="subtotal">0</span></p>
+            <button type="submit" class="pindotOrder">ADD TO ORDER</button>
+
+            <hr>
+            <h3>YOUR ORDERS</h3>
+
+            <div id="orderItems"></div>
+            <p>Total Items:<span id="orderCount">0</span></p>
+            <h3>TOTAL: &#8369 <span id="grandTotal">0</span></h3>
+
+            <button type="button" id="confirmOrder" class="pindotOrder">CONFIRM ORDER</button>
+          </div>
+
+      </div>
+    </form>
+
+  </div>
+</section>
+  <script src="menu.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<div class="YungFooter">
+     <p>&copy 2026 The Daily Wings. All Rights Reserved. </p>>
+  </div>
+</body>
+</html>

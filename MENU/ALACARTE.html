@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ala Carte - MENU - The Daily Wings</title>
+  <link rel="stylesheet" href="ALACARTE.css">
+</head>
+<body>
+
+<section class="header"> 
+  <div class="YungBanner">
+    <div class="lalagyanNgLogo">
+      <img src="menu-images/logo-icon.png" class="logoNaPic" alt="Logo">
+      <img src="menu-images/logo-text.png" class="logoNaSulat" alt="The Daily Wings">
+    </div>
+    <div class="nav">
+            <a href="../HOMEPAGE/HOME.html">Home</a>
+            <a href="../MENU/INDEX.html">Menu</a>
+            <a href="../FAQS/FAQS.html">FAQS</a>
+            <a href="../CONTACT US/CONTACT.html">Contact Us</a>
+        </div>
+  </div>
+</section>
+
+  <div class="yungLaman">
+
+    <div class="stripes left">
+      <div class="stripe malaki"></div>
+      <div class="stripe"></div>
+      <div class="stripe"></div>
+    </div>
+    <div class="stripes right">
+      <div class="stripe"></div>
+      <div class="stripe"></div>
+      <div class="stripe malaki"></div>
+    </div>
+
+    <h1>ALA CARTE</h1>
+
+    <div class="pilianNgMenu">
+      <a href="RICE.html">RICE MEAL</a>
+      <a href="ALACARTE.html" class="youAreHereCurrently">ALA CARTE</a>
+      <a href="BILAO.html">BILAO WINGS</a>
+    </div>
+
+    <form id="orderForm">
+      <div class="yungMenu">
+
+        <div class="items">
+          <img src="menu-images/ala-carte.jpg" class="picSaGilid" alt="Ala carte wings">
+          <div class="listahan">
+
+            <label class="row">
+              <input type="radio" name="item" value="2PCS WINGS" data-price="139.00" data-flavors="1">
+              <b>2PCS WINGS</b> <span>₱139.00</span><br>
+              <small>1 flavor</small>
+            </label>
+
+            <label class="row">
+              <input type="radio" name="item" value="4PCS WINGS" data-price="219.00" data-flavors="1">
+              <b>4PCS WINGS</b> <span>₱219.00</span><br>
+              <small>1 flavor</small>
+            </label>
+
+            <label class="row">
+              <input type="radio" name="item" value="6PCS WINGS" data-price="319.00" data-flavors="1">
+              <b>6PCS WINGS</b> <span>₱319.00</span><br>
+              <small>1 flavor with free dip</small>
+            </label>
+
+            <label class="row">
+              <input type="radio" name="item" value="8PCS WINGS" data-price="389.00" data-flavors="2">
+              <b>8PCS WINGS</b> <span>₱389.00</span><br>
+              <small>2 flavors with free dip</small>
+            </label>
+            
+            <label class="row">
+              <input type="radio" name="item" value="12PCS WINGS" data-price="489.00" data-flavors="3">
+              <b>12PCS WINGS</b> <span>₱489.00</span><br>
+              <small>3 flavors with free dip</small>
+            </label>
+          </div>
+        </div>
+
+         <div class="boxNgOrder">
+          <h3>YOUR ORDER</h3>
+
+          <div id="flavorOption">
+            <p><b>FLAVORS:</b></p>
+
+            <p id="flavorInstruction">Select a product first.</p>
+
+            <label class="flavor">
+              <input type="checkbox" name="flavor" value="Garlic Parmesan">Garlic Parmesan<br>
+            </label>
+            
+            <label>
+              <input type="checkbox" name="flavor" value="Smokey BBQ">Smokey BBQ<br>
+            </label>
+
+            <label>
+              <input type="checkbox" name="flavor" value="Hot Buffalo">Hot Buffalo<br>
+            </label>
+
+            <label>
+              <input type="checkbox" name="flavor" value="Cream of Tartar">Cream of Tartar<br>
+            </label>
+            
+            <label>
+              <input type="checkbox" name="flavor" value="Honey Mustard">Honey Mustard<br>
+            </label>
+
+            <label>
+              <input type="checkbox" name="flavor" value="Garlic Mayo">Garlic Mayo<br>
+            </label>
+
+            <p>Subtotal: &#8369 <span id="subtotal">0</span></p>
+            <button type="submit" class="pindotOrder">ADD TO ORDER</button>
+
+            <hr>
+            <h3>YOUR ORDERS</h3>
+            <div id="orderItems"></div>
+            <p>Total Items:<span id="orderCount">0</span></p>
+            <h3>TOTAL: &#8369 <span id="grandTotal">0</span></h3>
+
+            <button type="button" id="confirmOrder" class="pindotOrder">CONFIRM ORDER</button>
+          </div>
+
+      </div>
+
+      </div>
+    </form>
+  </div>
+
+   <div class="YungFooter">
+     <p>&copy 2026 The Daily Wings. All Rights Reserved. </p>>
+  </div>
+
+  <script src="menu.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  
+</body>
+</html>

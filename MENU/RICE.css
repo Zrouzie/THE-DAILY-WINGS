@@ -1,0 +1,573 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  color: #0b2a3f;
+  background-color: white;
+  background-image: url("menu-images/newspaper.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.header {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.YungBanner {
+  width: 100%;
+  min-height: 105px;
+  background-color: #0b2a3f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5% 15px 2%;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.lalagyanNgLogo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.logoNaPic {
+  width: 64px;
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+.logoNaSulat {
+  width: 240px;
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.nav a:hover {
+  color: #f08a24;
+}
+
+.bg-design {
+  flex: 1;
+  min-width: 0;
+}
+
+.yungLaman {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  padding: 20px 100px 60px;
+}
+
+.stripes {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  gap: 10px;
+}
+
+.left {
+  left: 10px;
+}
+
+.right {
+  right: 10px;
+}
+
+.stripe {
+  width: 14px;
+  background-color: #d32f2f;
+  flex-shrink: 0;
+}
+
+.stripe.malaki {
+  width: 28px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 56px;
+  margin: 10px 0 20px;
+}
+
+.pilianNgMenu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.pilianNgMenu a {
+  padding: 10px 20px;
+  background-color: #b71c1c;
+  border: 2px solid #d32f2f;
+  border-radius: 40px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.pilianNgMenu a:hover {
+  background-color: #efe2de;
+}
+
+.pilianNgMenu a.youAreHereCurrently {
+  background-color: rgb(229, 207, 207);
+  border-color: 2px solid #d32f2f;
+  color: #0b2a3f;
+}
+
+#orderForm {
+  width: 100%;
+  min-width: 0;
+}
+
+.yungMenu {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  width: 100%;
+  min-width: 0;
+}
+
+.items {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  order: 1;
+}
+
+.card {
+  display: block;
+  width: 200px;
+  flex: 0 1 200px;
+  min-width: 0;
+  background-color: #f7efed;
+  border: 2px solid #e3d9cf;
+  border-radius: 30px;
+  padding: 15px;
+  font-size: 14px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  display: block;
+  margin: 0 auto 10px;
+  height: 140px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.card span {
+  float: right;
+}
+
+.card small {
+  color: gray;
+}
+
+.card input {
+  margin-right: 4px;
+}
+
+.boxNgOrder {
+  width: 280px;
+  min-width: 280px;
+  flex-shrink: 0;
+  background-color: #f7efed;
+  border: 2px solid #e3d9cf;
+  border-radius: 30px;
+  padding: 20px 24px;
+  order: 2;
+  overflow-wrap: anywhere;
+}
+
+.boxNgOrder h3 {
+  margin-bottom: 15px;
+  margin-top: 15px;
+}
+
+.boxNgOrder p {
+  margin: 12px 0;
+}
+
+.boxNgOrder input[type="number"] {
+  width: 60px;
+  padding: 4px;
+}
+
+.flavor {
+  display: block;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.pindotOrder {
+  width: 100%;
+  margin-top: 18px;
+  margin-bottom: 10px;
+  padding: 14px;
+  background-color: #d32f2f;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+}
+
+.pindotOrder:hover {
+  background-color: #b71c1c;
+}
+
+.quantityControl {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.quantityControl button {
+  background-color: #d62828;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  width: 40px;
+  height: 40px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.quantityControl input {
+  width: 70px;
+  height: 40px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.YungFooter {
+  background-color: #0b2a3f;
+  padding: 20px;
+  width: 100%;
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+.YungFooter p {
+font-family: Arial, sans-serif;
+color: #f7efed;
+text-align: center;
+}
+
+.header {
+ position: sticky;
+  top: 0;
+  z-index: 100; 
+}
+
+@media screen and (max-width: 1000px) {
+  .YungBanner {
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    gap: 18px;
+  }
+
+  .logoNaPic {
+    width: 55px;
+  }
+
+  .logoNaSulat {
+    width: 210px;
+  }
+
+  .nav {
+    gap: 20px;
+  }
+
+  .nav a {
+    font-size: 16px;
+  }
+
+  .yungLaman {
+    padding: 25px 60px 50px;
+  }
+
+  .yungMenu {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .items {
+    width: 100%;
+    flex: none;
+    order: 1;
+  }
+
+  .boxNgOrder {
+    width: 100%;
+    max-width: 600px;
+    min-width: 0;
+    order: 2;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .YungBanner {
+    padding: 18px 12px;
+    gap: 15px;
+  }
+
+  .logoNaPic {
+    width: 45px;
+  }
+
+  .logoNaSulat {
+    width: 180px;
+  }
+
+  .nav {
+    width: 100%;
+    gap: 12px 20px;
+  }
+
+  .nav a {
+    font-size: 14px;
+  }
+
+  .yungLaman {
+    padding: 20px 35px 40px;
+  }
+
+  h1 {
+    font-size: 38px;
+  }
+
+  .pilianNgMenu {
+    gap: 8px;
+  }
+
+  .pilianNgMenu a {
+    padding: 9px 15px;
+    font-size: 13px;
+  }
+
+  .stripes {
+    gap: 5px;
+  }
+
+  .left {
+    left: 5px;
+  }
+
+  .right {
+    right: 5px;
+  }
+
+  .stripe {
+    width: 4px;
+  }
+
+  .stripe.malaki {
+    width: 8px;
+  }
+
+  .yungMenu {
+    gap: 25px;
+  }
+
+  .items {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+  }
+
+  .card {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border-radius: 18px;
+    font-size: 12px;
+  }
+
+  .card img {
+    width: 100%;
+    height: 110px;
+    object-fit: contain;
+  }
+
+  .boxNgOrder {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .boxNgOrder h3 {
+    font-size: 18px;
+  }
+
+  .boxNgOrder label {
+    font-size: 14px;
+  }
+
+  .pindotOrder {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .YungFooter {
+    padding: 18px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .YungBanner {
+    padding: 15px 8px;
+  }
+
+  .logoNaPic {
+    width: 38px;
+  }
+
+  .logoNaSulat {
+    width: 150px;
+  }
+
+  .nav {
+    gap: 10px 14px;
+  }
+
+  .nav a {
+    font-size: 12px;
+  }
+
+  .yungLaman {
+    padding: 20px 25px 35px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .items {
+    gap: 8px;
+  }
+
+  .card {
+    padding: 9px;
+    font-size: 11px;
+  }
+
+  .card img {
+    height: 90px;
+  }
+
+  .boxNgOrder {
+    padding: 15px;
+  }
+}
+
+@media screen and (min-width: 1001px) {
+  .items {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .card:nth-child(4) {
+    grid-column: 1;
+  }
+}
+
+
+.quantity-btn {
+  background-color: #092132;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.remove-btn {
+  background-color: #092132;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 15px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.quantity-btn:hover,
+.remove-btn:hover {
+  background-color: #20465e;
+}

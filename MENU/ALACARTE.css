@@ -1,0 +1,603 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  color: #0b2a3f;
+  background-color: white;
+  background-image: url("menu-images/newspaper.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.YungBanner {
+  background-color: #0b2a3f;
+  min-height: 105px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5% 15px 2%;
+}
+
+.logoNaPic {
+  width: 64px;
+  vertical-align: middle;
+}
+
+.logoNaSulat {
+  width: 240px;
+  vertical-align: middle;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 0px;
+}
+
+.nav a:hover {
+  color: #f08a24;
+}
+
+.yungLaman {
+  position: relative;
+  padding: 20px 130px 60px;
+  flex: 1;
+}
+
+.stripes {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  gap: 10px;
+}
+
+.left {
+  left: 10px;
+}
+
+.right {
+  right: 10px;
+}
+
+.stripe {
+  width: 14px;
+  background-color: #d32f2f;
+}
+
+.stripe.malaki {
+  width: 28px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 56px;
+  margin: 10px 0 20px;
+}
+
+.pilianNgMenu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.pilianNgMenu a {
+  padding: 10px 20px;
+  background-color: #b71c1c;
+  border: 2px solid #d32f2f;
+  border-radius: 40px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.pilianNgMenu a:hover {
+  background-color: #efe2de;
+}
+
+.pilianNgMenu a.youAreHereCurrently {
+  background-color: rgb(229, 207, 207);
+  border-color: 2px solid #d32f2f;
+  color: #0b2a3f;
+}
+
+.yungMenu {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.items {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.picSaGilid {
+  width: 390px;
+  border-radius: 20px;
+  outline: 4px solid #aaa;
+}
+
+.listahan {
+  flex: 1;
+  min-width: 280px;
+}
+
+.row {
+  display: block;
+  background-color: #f7efed;
+  border-radius: 40px;
+  padding: 14px 30px;
+  margin-bottom: 14px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.row:hover {
+  background-color: #efe2de;
+}
+
+.row span {
+  float: right;
+}
+
+.row small {
+  color: gray;
+  font-size: 13px;
+}
+
+.boxNgOrder {
+  width: 280px;
+  min-width: 280px;
+  flex-shrink: 0;
+  background-color: #f7efed;
+  border: 2px solid #e3d9cf;
+  border-radius: 30px;
+  padding: 20px 24px;
+  order: 2;
+  overflow-wrap: anywhere;
+}
+
+.boxNgOrder h3 {
+  margin-bottom: 15px;
+  margin-top: 15px;
+}
+
+.boxNgOrder p {
+  margin: 12px 0;
+}
+
+.boxNgOrder input[type="number"] {
+  width: 60px;
+  padding: 4px;
+}
+
+.flavor {
+  display: block;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.pindotOrder {
+  width: 100%;
+  margin-top: 18px;
+  margin-bottom: 10px;
+  padding: 14px;
+  background-color: #d32f2f;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+}
+
+.pindotOrder:hover {
+  background-color: #b71c1c;
+}
+
+.quantityControl {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.quantityControl button {
+  background-color: #d62828;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  width: 40px;
+  height: 40px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.quantityControl input {
+  width: 70px;
+  height: 40px;
+  text-align: center;
+  font-size: 18px;}
+
+.YungFooter {
+  background-color: #0b2a3f;
+  padding: 20px;
+}
+
+.YungFooter p {
+font-family: Arial, sans-serif;
+color: #f7efed;
+text-align: center;
+}
+
+.header {
+ position: sticky;
+  top: 0;
+  z-index: 100; 
+}
+
+
+@media screen and (max-width: 1000px) {
+  .YungBanner {
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    gap: 18px;
+  }
+
+  .lalagyanNgLogo {
+    justify-content: center;
+  }
+
+  .logoNaPic {
+    width: 55px;
+  }
+
+  .logoNaSulat {
+    width: 210px;
+  }
+
+  .nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+  }
+
+  .nav a {
+    margin: 0;
+    font-size: 16px;
+  }
+
+  .yungLaman {
+    padding: 25px 60px 50px;
+  }
+
+  .stripes {
+    gap: 6px;
+  }
+
+  .left {
+    left: 8px;
+  }
+
+  .right {
+    right: 8px;
+  }
+
+  .stripe {
+    width: 9px;
+  }
+
+  .stripe.malaki {
+    width: 18px;
+  }
+
+  .yungMenu {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .items {
+    width: 100%;
+    flex: none;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .picSaGilid {
+    width: 40%;
+    max-width: 390px;
+    height: auto;
+  }
+
+  .listahan {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .boxNgOrder {
+    width: 100%;
+    max-width: 600px;
+  }
+
+  .YungFooter {
+    width: 100%;
+    padding: 20px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .YungBanner {
+    padding: 18px 12px;
+    gap: 15px;
+  }
+
+  .logoNaPic {
+    width: 45px;
+  }
+
+  .logoNaSulat {
+    width: 180px;
+  }
+
+  .nav {
+    width: 100%;
+    gap: 12px 18px;
+  }
+
+  .nav a {
+    font-size: 14px;
+  }
+
+  .yungLaman {
+    padding: 20px 35px 40px;
+  }
+
+  h1 {
+    font-size: 38px;
+  }
+
+  .pilianNgMenu {
+    gap: 8px;
+  }
+
+  .pilianNgMenu a {
+    padding: 9px 15px;
+    font-size: 13px;
+  }
+
+  .stripes {
+    gap: 4px;
+  }
+
+  .left {
+    left: 5px;
+  }
+
+  .right {
+    right: 5px;
+  }
+
+  .stripe {
+    width: 4px;
+  }
+
+  .stripe.malaki {
+    width: 8px;
+  }
+
+  .items {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .picSaGilid {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .listahan {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .row {
+    padding: 12px 18px;
+    font-size: 15px;
+    border-radius: 25px;
+  }
+
+  .row small {
+    font-size: 12px;
+  }
+
+  .boxNgOrder {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px;
+  }
+
+  .boxNgOrder h3 {
+    font-size: 18px;
+  }
+
+  .boxNgOrder label {
+    font-size: 14px;
+  }
+
+  .pindotOrder {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .YungFooter {
+    padding: 18px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .YungBanner {
+    padding: 15px 8px;
+  }
+
+  .logoNaPic {
+    width: 38px;
+  }
+
+  .logoNaSulat {
+    width: 150px;
+  }
+
+  .nav {
+    gap: 10px 14px;
+  }
+
+  .nav a {
+    font-size: 12px;
+  }
+
+  .yungLaman {
+    padding: 20px 25px 35px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .stripes {
+    gap: 3px;
+  }
+
+  .stripe {
+    width: 3px;
+  }
+
+  .stripe.malaki {
+    width: 6px;
+  }
+
+  .picSaGilid {
+    max-width: 250px;
+  }
+
+  .row {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .boxNgOrder {
+    padding: 15px;
+  }
+
+  .YungFooter {
+    padding: 15px;
+  }
+}
+
+.quantity-btn {
+  background-color: #092132;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.remove-btn {
+  background-color: #092132;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 15px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.quantity-btn:hover,
+.remove-btn:hover {
+  background-color: #20465e;
+}
+
+.modal-overlay {
+  display: none; /* Hidden by default */
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* Dims the background */
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  background: #fff8f0;
+  border: 3px solid #8b4513;
+  border-radius: 20px;
+  padding: 25px 35px;
+  text-align: center;
+  font-family: sans-serif;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  animation: popIn 0.2s ease-out;
+}
+
+.modal-box button {
+  margin-top: 15px;
+  background: #8b4513;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+@keyframes popIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
